@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiVideojuegos - Backup", "ApiVideojuegos - Backup.csproj", "{56855FF8-5056-D0F0-5C70-9C4DFDE2ACF4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiVideojuegos", "ApiVideojuegos.csproj", "{BF132FEB-3154-E45A-05E7-BC64F85201F3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56855FF8-5056-D0F0-5C70-9C4DFDE2ACF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56855FF8-5056-D0F0-5C70-9C4DFDE2ACF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56855FF8-5056-D0F0-5C70-9C4DFDE2ACF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56855FF8-5056-D0F0-5C70-9C4DFDE2ACF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF132FEB-3154-E45A-05E7-BC64F85201F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF132FEB-3154-E45A-05E7-BC64F85201F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF132FEB-3154-E45A-05E7-BC64F85201F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF132FEB-3154-E45A-05E7-BC64F85201F3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {12997FB7-C142-46AE-8F1D-1546F7687644}
+	EndGlobalSection
+EndGlobal
